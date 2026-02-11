@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Model files (too large for git)
+*.bin
+*.safetensors
+research_and_training/models/
+
+# Dataset files (if too large)
+# Uncomment if your dataset is large
+# research_and_training/data/raw/*.json
+research_and_training/data/processed/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+*.pyc
+.pytest_cache/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
